@@ -9,6 +9,11 @@ Revisions (thinking_revised — main.py ditulis lalu direvisi 2x di sesi ini):
 - v1: "...filed a bug report saying I was late."
 - v2: "...filed a bug report titled 'agent is late.'" (punchline dikuatkan: judul bug report yang menuduh si agen)
 - v3: "...build was green — and then..." (em-dash sebagai jeda komik sebelum punchline)
+- Round 2: main.py + README + SELF-SCORE ditulis ulang via heredoc
+  terekam setelah Round 1 (01a2438d) gagal thinking_reproduces dan
+  thinking_revised — draft v1-v3 ditulis dengan file tools yang
+  panggilannya tidak terekam di transkrip sesi, jadi check tidak
+  melihat satu pun authored line. Isi line tidak berubah.
 
 | Kategori (max 25) | Skor | Alasan |
 |---|---|---|
